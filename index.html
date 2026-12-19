@@ -209,7 +209,7 @@ const QZ=[
 {q:['شو هوايتك؟','What is your hobby?'],free:1,o:[['ألعاب فيديو','Video games',-1,55],['رياضة','Sports',1,25],['موسيقى','Music',0,45],['مسلسلات','Binge series',0,70],['ما عندي هوايات، بدي أضل مرتاح','No hobbies, I want to stay comfortable',0,100]]},
 {q:['لو الـ AI صار إنسان بكرة، شو بتعمل⟦|ي⟧؟','If AI became human tomorrow, what would you do?'],o:[['أعزمه على قهوة','Buy it a coffee',-1,0],['أطلب منه واجبي','Ask it to do my homework',0,0],['أهرب','Run away',1,0],['أعرّفه على صحابي','Introduce it to my friends',1,0],['بقتله عشان ما يفضحني 💀','I kill it so it can’t expose me 💀',1,0]]},
 {q:['كم مرة غششك الـ AI بامتحان؟','How many times did AI help you cheat in an exam?'],o:[['ولا مرة (بكذب)','Never (lying)',0,5],['مرة أو مرتين','Once or twice',0,35],['كل امتحان','Every exam',-1,85],['الامتحان؟ أنا بسأله بس','Exam? I just ask it',-1,100]]},
-{q:['اشترك⟦ت|تي⟧ بالنادي وعبّي⟦ت|تي⟧ الفورم وعمل⟦ت|تي⟧ فلو للحساب؟ بدون كذب 👀','Did you join, fill the Google Form and follow our account? No lying 👀'],o:[['✅ عملت كل شي، وبشرفي','✅ Did it all, I swear',0,0],['📝 عبّي⟦ت|تي⟧ الفورم بس','📝 Only the form',0,0],['📲 عمل⟦ت|تي⟧ فلو بس','📲 Only the follow',0,0],['😅 ولا وحدة','😅 None of them',0,0]]}];
+{q:['اشترك⟦ت|تي⟧ بالنادي وعبّي⟦ت|تي⟧ الفورم وعمل⟦ت|تي⟧ فلو للحساب؟ بدون كذب 👀','Did you join, fill the Google Form and follow our account? No lying 👀'],o:[['✅ عملت كل شي، 🤓','✅ Did it all, I swear',0,0],['📝 عبّي⟦ت|تي⟧ الفورم بس','📝 Only the form',0,0],['📲 عمل⟦ت|تي⟧ فلو بس','📲 Only the follow',0,0],['😅 ولا وحدة','😅 None of them',0,0]]}];
 function opt(n,k){const o=QZ[n].o;return k<o.length?o[k]:[custom[n],custom[n],0,45]}
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let qi=0,ans=[];
